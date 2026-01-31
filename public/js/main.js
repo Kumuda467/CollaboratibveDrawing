@@ -161,3 +161,9 @@ function updateUserCount() {
     const count = usersContainer.children.length;
     userCountBadge.textContent = `${count} user${count !== 1 ? 's' : ''} online`;
 }
+
+const socket = io(
+  window.location.hostname === "localhost"
+    ? "http://localhost:3000"
+    : "http://collaboratibvedrawing-production.up.railway.app"
+);
